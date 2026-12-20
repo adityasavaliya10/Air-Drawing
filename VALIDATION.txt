@@ -1,0 +1,6 @@
+Validation: 20 December 2026
+Six automated tests passed.
+Python source compiled successfully.
+MediaPipe lite model initialization and 320x240 blank-frame inference passed.
+Validation environment: Linux, Python 3.11, pinned dependencies.
+Live Windows USB webcam operation, real-hand accuracy and latency have not been measured here.
