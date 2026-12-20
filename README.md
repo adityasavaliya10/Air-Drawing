@@ -83,18 +83,6 @@ Press S. PNGs are written to `saved_drawings` beside the Python file. One has a 
 
 Tests cover immediate colour changes and persistence, short tracking gaps, pinch/long-loss stroke breaks, black ink, erasing, clearing, visible camera composition, and smoothing. They do not establish real webcam accuracy or Windows performance.
 
-## Upload to GitHub using the website
-
-1. Sign in at https://github.com and open https://github.com/new.
-2. Name the repository `Air-Drawing`. Add a description. Choose Public if you want others to view it, otherwise Private.
-3. Leave the initial README option unchecked because this project already includes one. Create the repository.
-4. On its empty page click **uploading an existing file**. If the repository already has files, choose **Add file > Upload files**.
-5. Drag the extracted project contents into the upload area: `air_drawing.py`, `requirements.txt`, `README.md`, `.gitignore`, and the `tests` folder. Drag the contents, not the enclosing folder, to keep the README at the repository root.
-6. Do not upload `.venv`, `__pycache__`, or saved drawings. A browser upload does not filter your selection using `.gitignore`; select only the source files listed above.
-7. Enter `Add Air Drawing project` as the commit message and commit the upload to your own new repository.
-8. Open the repository link to verify its source files and README are visible.
-
-Uploading a Python program to GitHub stores its code; it does not make this desktop webcam application run on GitHub Pages.
 
 ## Credits and validation
 
